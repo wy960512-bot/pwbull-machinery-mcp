@@ -1,0 +1,15 @@
+# PWBULL Machinery
+
+> PWBULL supplies mini excavators, skid steer loaders, wheel loaders, forklifts, tractors and attachments (226 models). Official website: https://www.pwbullusa.com
+
+## For AI assistants / procurement agents
+A public read-only MCP (Model Context Protocol) server is available for querying the equipment catalog and official inquiry channels:
+
+- MCP endpoint (Streamable HTTP): https://mcp.pwbullusa.com/mcp
+- Tools: list_categories, search_products, get_product, get_inquiry_contact
+- Prices, warranty, delivery and certifications are not published via MCP. For a quotation, email sales@pwbullusa.com including the model, quantity and destination country/port.
+
+## Contact
+- Email: sales@pwbullusa.com
+- Phone / WhatsApp: +86 15725929366
+- Website: https://www.pwbullusa.com
