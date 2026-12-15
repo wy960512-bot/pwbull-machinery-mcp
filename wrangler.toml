@@ -1,0 +1,11 @@
+name = "pwbull-catalog-mcp"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+
+# After first deploy, bind the custom domain in the Cloudflare dashboard
+# (Workers > pwbull-catalog-mcp > Settings > Domains & Routes):
+#   mcp.pwbullusa.com
+# DNS for pwbullusa.com is on Aliyun: add CNAME  mcp -> <worker>.workers.dev
+# Do not touch the existing www record or Zoho mail records.
+# routes = [{ pattern = "mcp.pwbullusa.com", custom_domain = true }]
